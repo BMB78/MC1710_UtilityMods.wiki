@@ -1,130 +1,113 @@
-## 環境  
+## 環境
 - Minecraft : 1.7.10
-- Forge : Build 1614
+- Forge : Build 1558 / 1614
 
-## 軽量化系  
-|Mod名|DL|前提Mod|
-|---------------|:--------------:|--------------------|
-|Better FPS     |[CurseForge][3] ||
-|Entity LagFix  |[CurseForge][10]||
-|FastCraft      |[CurseForge][12]||
-|FastLeafDecay  |[CurseForge][13]||
-|Stackie        |[CurseForge][23]|[LunatriusCore][101]|
+## 軽量化系
+| Mod名           | DL                | 前提Mod               |
+| --------------- |:-----------------:| --------------------- |
+| Better FPS      | [CurseForge][101] |                       |
+| Entity LagFix   | [CurseForge][102] |                       |
+| FastCraft       | [CurseForge][103] |                       |
+| FastLeafDecay   | [CurseForge][104] |                       |
+| Stackie         | [CurseForge][105] | [LunatriusCore][2001] |
 
-## GUI改善  
-|Mod名|DL|前提Mod|
-|---------------|:--------------:|--------------------|
-|Better Achievements|[CurseForge][2]||
-|Clean View|[CurseForge][5]||
-|Colorblind Helper|[CurseForge][6]||
-|InGame Info XML|[CurseForge][17]|[LunatriusCore][101]|
-|Unicode Font Fixer|[CurseForge][26]||
+## GUI改善
+| Mod名               | DL                | 前提Mod               |
+| ------------------- |:-----------------:| --------------------- |
+| Better Achievements | [CurseForge][201] |                       |
+| Colorblind Helper   | [CurseForge][202] |                       |
+| InGame Info XML     | [CurseForge][203] | [LunatriusCore][2001] |
+| Unicode Font Fixer  | [CurseForge][204] |                       |
 
 ## 視覚効果改善
-|Mod名|DL|前提Mod|
-|---------------|:--------------:|--------------------|
-|Clean View|[CurseForge][5]||
-|FogNerf|[CurseForge][14]||
-|Fov Control|[CurseForge][15]||
-|NoNausea|[CurseForge][21]||
+| Mod名           | DL                | 前提Mod              |
+| --------------- |:-----------------:| -------------------- |
+| Clean View      | [CurseForge][301] |                      |
+| FogNerf         | [CurseForge][302] |                      |
+| Fov Control     | [CurseForge][303] |                      |
+| NoNausea        | [CurseForge][304] |                      |
 
 ## インベントリ操作
-|Mod名|DL|前提Mod|
-|---------------|:--------------:|--------------------|
-|Crafting Tweaks|[CurseForge][7]||
-|Dual Hotbar|[CurseForge][8]||
-|Mouse Tweaks|[CurseForge][20]||
-|Quick Hotbar|[CurseForge][22]||
-|TrashSlot|[CurseForge][25]||
+| Mod名             | DL                | 前提Mod              |
+| ----------------- |:-----------------:| -------------------- |
+| Crafting Tweaks   | [CurseForge][401] |                      |
+| Dual Hotbar       | [CurseForge][402] |                      |
+| Mouse Tweaks      | [CurseForge][403] |                      |
+| Quick Hotbar      | [CurseForge][404] |                      |
+| TrashSlot         | [CurseForge][405] |                      |
 
 ## NEI拡張
-|Mod名|DL|前提Mod|
-|---------------|:--------------:|--------------------|
-|INpureCore|[CurseForge][18]||
-|Just Enough Calculation|[CurseForge][19]||
+| Mod名                   | DL                | 前提Mod              |
+| ------------------------|:-----------------:| -------------------- |
+| INpureCore              | [CurseForge][801] |                      |
+| Just Enough Calculation | [CurseForge][802] |                      |
 
 ## 一括破壊系
-|Mod名|DL|前提Mod|
-|---------------|:--------------:|--------------------|
-|VeinMiner|[CurseForge][28]||
+| Mod名           | DL                | 前提Mod              |
+| --------------- |:-----------------:| -------------------- |
+| VeinMiner       | [CurseForge][501] |                      |
+
+## コマンド拡張
+| Mod名           | DL                        | 前提Mod              |
+| --------------- |:-------------------------:| -------------------- |
+| KeyToCommand    | [非公式JPフォーラム][600] |                      |
+| HelpFixer       | [CurseForge][601]         |                      |
+
+## 鉱石辞書
+| Mod名           | DL                        | 前提Mod              |
+| --------------- |:-------------------------:| -------------------- |
+| Auto Unify      | [非公式JPフォーラム][701] |                      |
+
 
 ## その他
-|Mod名|DL|前提Mod|
-|---------------|:--------------:|--------------------|
-|Biome Tweaker|[CurseForge][4]||
-|EnderCore|[CurseForge][9]||
-|Extended Potions|[CurseForge][11]||
-|Toggler|[CurseForge][24]||
-|PickupWidely|[非公式JPフォーラム][29]||
-|SpawnChecker|[非公式JPフォーラム][30]||
+| Mod名               | DL                         | 前提Mod              |
+| ------------------- |:--------------------------:| -------------------- |
+| Biome Tweaker       | [CurseForge][1001]         |                      |
+| Extended Potions    | [CurseForge][1002]         |                      |
+| Toggler             | [CurseForge][1003]         |                      |
+| PickupWidely        | [非公式JPフォーラム][1004] |                      |
+| SpawnChecker        | [非公式JPフォーラム][1005] |                      |
 
+<!-- Link IDs -->
 
-<!--
-|Mod名|DL|前提Mod|
-|-|:-:||
-|Auto Unify|[非公式JPフォーラム][1]||
-|Better Achievements|[CurseForge][2]||
-|Better FPS|[CurseForge][3]||
-|Biome Tweaker|[CurseForge][4]||
-|Clean View|[CurseForge][5]||
-|Colorblind Helper|[CurseForge][6]||
-|Crafting Tweaks|[CurseForge][7]||
-|Dual Hotbar|[CurseForge][8]||
-|EnderCore|[CurseForge][9]||
-|Entity LagFix|[CurseForge][10]||
-|Extended Potions|[CurseForge][11]||
-|FastCraft|[CurseForge][12]||
-|FastLeafDecay|[CurseForge][13]||
-|FogNerf|[CurseForge][14]||
-|Fov Control|[CurseForge][15]||
-|HelpFixer|[CurseForge][16]||
-|InGame Info XML|[CurseForge][17]|[LunatriusCore][101]|
-|INpureCore|[CurseForge][18]||
-|Just Enough Calculation|[CurseForge][19]||
-|Mouse Tweaks|[CurseForge][20]||
-|NoNausea|[CurseForge][21]||
-|Quick Hotbar|[CurseForge][22]||
-|Stackie|[CurseForge][23]|[LunatriusCore][101]|
-|Toggler|[CurseForge][24]||
-|TrashSlot|[CurseForge][25]||
-|Unicode Font Fixer|[CurseForge][26]||
-|UniDict|[CurseForge][27]||
-|VeinMiner|[CurseForge][28]||
-|PickupWidely|[非公式JPフォーラム][29]||
-|SpawnChecker|[非公式JPフォーラム][30]||
-||[CurseForge][31]||
-||[CurseForge][32]||
-||[CurseForge][]||
--->
+[101]: http://minecraft.curseforge.com/projects/betterfps
+[102]: http://minecraft.curseforge.com/projects/entity-lagfix-lag-fix
+[103]: http://minecraft.curseforge.com/projects/fastcraft
+[104]: http://minecraft.curseforge.com/projects/fastleafdecay
+[105]: http://minecraft.curseforge.com/projects/stackie
 
-[1]: http://forum.minecraftuser.jp/viewtopic.php?f=13&t=19445
-[2]: http://minecraft.curseforge.com/projects/betterachievements
-[3]: http://minecraft.curseforge.com/projects/betterfps
-[4]: http://minecraft.curseforge.com/projects/biometweaker
-[5]: http://minecraft.curseforge.com/projects/cleanview
-[6]: http://minecraft.curseforge.com/projects/colorblindhelper
-[7]: http://minecraft.curseforge.com/projects/crafting-tweaks
-[8]: http://minecraft.curseforge.com/projects/dual-hotbar
-[9]: http://minecraft.curseforge.com/projects/endercore
-[10]: http://minecraft.curseforge.com/projects/entity-lagfix-lag-fix
-[11]: http://minecraft.curseforge.com/projects/extended-potions
-[12]: http://minecraft.curseforge.com/projects/fastcraft
-[13]: http://minecraft.curseforge.com/projects/fastleafdecay
-[14]: http://minecraft.curseforge.com/projects/fognerf
-[15]: http://minecraft.curseforge.com/projects/fov-control
-[16]: http://minecraft.curseforge.com/projects/helpfixer
-[17]: http://minecraft.curseforge.com/projects/ingame-info-xml
-[18]: http://minecraft.curseforge.com/projects/inpurecore
-[19]: http://minecraft.curseforge.com/projects/just-enough-calculation
-[20]: http://minecraft.curseforge.com/projects/mouse-tweaks
-[21]: http://minecraft.curseforge.com/projects/nonausea
-[22]: http://minecraft.curseforge.com/projects/quick-hotbar
-[23]: http://minecraft.curseforge.com/projects/stackie
-[24]: http://minecraft.curseforge.com/projects/toggler
-[25]: http://minecraft.curseforge.com/projects/trashslot
-[26]: http://minecraft.curseforge.com/projects/unicode-font-fixer
-[27]: http://minecraft.curseforge.com/projects/unidict
-[28]: http://minecraft.curseforge.com/projects/veinminer
-[29]: http://forum.minecraftuser.jp/viewtopic.php?f=13&t=6874
-[30]: http://forum.minecraftuser.jp/viewtopic.php?f=13&t=3835
-[101]: http://minecraft.curseforge.com/projects/lunatriuscore
+[201]: http://minecraft.curseforge.com/projects/betterachievements
+[202]: http://minecraft.curseforge.com/projects/colorblindhelper
+[203]: http://minecraft.curseforge.com/projects/ingame-info-xml
+[204]: http://minecraft.curseforge.com/projects/unicode-font-fixer
+
+[301]: http://minecraft.curseforge.com/projects/cleanview
+[302]: http://minecraft.curseforge.com/projects/fognerf
+[303]: http://minecraft.curseforge.com/projects/fov-control
+[304]: http://minecraft.curseforge.com/projects/nonausea
+
+[401]: http://minecraft.curseforge.com/projects/crafting-tweaks
+[402]: http://minecraft.curseforge.com/projects/dual-hotbar
+[403]: http://minecraft.curseforge.com/projects/mouse-tweaks
+[404]: http://minecraft.curseforge.com/projects/quick-hotbar
+[405]: http://minecraft.curseforge.com/projects/trashslot
+
+[501]: http://minecraft.curseforge.com/projects/veinminer
+
+[600]: http://minecraft.curseforge.com/projects/helpfixer
+[601]: http://forum.minecraftuser.jp/viewtopic.php?f=13&t=27832 "KeyToCommand"
+
+[701]: http://forum.minecraftuser.jp/viewtopic.php?f=13&t=19445 "Auto Unify"
+[702]: http://minecraft.curseforge.com/projects/unidict
+
+[801]: http://minecraft.curseforge.com/projects/inpurecore
+[802]: http://minecraft.curseforge.com/projects/just-enough-calculation
+
+[1001]: http://minecraft.curseforge.com/projects/biometweaker
+[1002]: http://minecraft.curseforge.com/projects/extended-potions
+[1003]: http://minecraft.curseforge.com/projects/toggler
+[1004]: http://forum.minecraftuser.jp/viewtopic.php?f=13&t=6874 "PickupWidely"
+[1005]: http://forum.minecraftuser.jp/viewtopic.php?f=13&t=3835 "SpawnChecker"
+
+[2001]: http://minecraft.curseforge.com/projects/lunatriuscore
+[2002]: http://minecraft.curseforge.com/projects/endercore
