@@ -2,85 +2,88 @@
 - Minecraft : 1.7.10
 - Forge : Build 1558 / 1614
 
+※ CF : CurseForge  
+※ JUF : 非公式日本ユーザーフォーラム
+
 ## 軽量化系
-| Mod名           | DL                | 前提Mod               |
-| --------------- |:-----------------:| --------------------- |
-| Better FPS      | [CurseForge][101] |                       |
-| Entity LagFix   | [CurseForge][102] |                       |
-| FastCraft       | [CurseForge][103] |                       |
-| FastLeafDecay   | [CurseForge][104] |                       |
-| FixVanilla      | [JUF       ][106] |                       |
-| Stackie         | [CurseForge][105] | [LunatriusCore][2001] |
+| Mod名         | DL         | 前提Mod               | 解説   | Comment                                                                                                                                |
+| ------------- | :--------: | --------------------- | :----: | -------                                                                                                                                |
+| Better FPS    | [CF][101]  |                       |        | 本体で使われる三角関数の計算方法を置き換える <br> Fastcraftと併用可能                                                                  |
+| Entity LagFix | [CF][102]  |                       |        | エンティティのカウント・操作等を行うコマンドの追加                                                                                     |
+| FastCraft     | [CF][103]  |                       |        | 画面描画の改善を行い、FPSの向上を図る <br> 不具合の出るModが少ない                                                                     |
+| FastLeafDecay | [CF][104]  |                       |        | 木の葉の消失速度を変更できる <br> 一部の特殊な木（TC4等）には効果が無い                                                                |
+| FixVanilla    | [JUF][106] |                       |        | 本体のセーブ間隔（デフォルトで30秒おき）を変更できる <br> 5分（300秒）程度が推奨値                                                     |
+| Stackie       | [CF][105]  | [LunatriusCore][2001] |        | ドロップ状態のエンティティ（アイテム、経験値オーブ等）をスタックする <br> 画面に表示されるエンティティ数が減るため、描画負荷が軽減する |
 
 ## GUI改善
-| Mod名               | DL                | 前提Mod               |
-| ------------------- |:-----------------:| --------------------- |
-| Better Achievements | [CurseForge][201] |                       |
-| Colorblind Helper   | [CurseForge][202] |                       |
-| InGame Info XML     | [CurseForge][203] | [LunatriusCore][2001] |
-| Unicode Font Fixer  | [CurseForge][204] |                       |
+| Mod名               | DL        | 前提Mod               | 解説   | Comment                                                                                                                                  |
+| ------------------- | :-------: | --------------------- | :----: | -------                                                                                                                                  |
+| Better Achievements | [CF][201] |                       |        | 実績画面で画面の切替をタブ形式で選択できるようになる                                                                                     |
+| Colorblind Helper   | [CF][202] |                       |        | アイテムにキャプションを設定することができる <br> 例）鉄インゴットに"Fe"と表示させるなど                                                 |
+| InGame Info XML     | [CF][203] | [LunatriusCore][2001] |        | GUIに様々な情報を表示できるようになる <br> カスタマイズ性が高く、連携Modの情報も表示可能                                                 |
+| Unicode Font Fixer  | [CF][204] |                       |        | フォントに2Byte文字（日本語など）設定している際の表示欠け等を修正する <br> GUI表示がLarge以外で文字が潰れてしまう現象（HQM等）も修正する |
 
 ## 視覚効果改善
-| Mod名           | DL                | 前提Mod              |
-| --------------- |:-----------------:| -------------------- |
-| Clean View      | [CurseForge][301] |                      |
-| FogNerf         | [CurseForge][302] |                      |
-| Fov Control     | [CurseForge][303] |                      |
-| NoNausea        | [CurseForge][304] |                      |
+| Mod名       | DL        | 前提Mod | 解説   | Comment                                                                                                            |
+| ----------- | :-------: | ------- | :----: | -------                                                                                                            |
+| Clean View  | [CF][301] |         |        | 主観視点でポーションエフェクト（もやもや）を消去する <br> 効果自体には影響しない                                   |
+| FogNerf     | [CF][302] |         |        | 高所・距離・水中・奈落の霧を除去する <br> それぞれON/OFFが可能                                                     |
+| Fov Control | [CF][303] |         |        | ダッシュ時等のFOV変化を個別設定できるようになる                                                                    |
+| NoNausea    | [CF][304] |         |        | 吐き気の効果を受けた際の画面揺れを消去する <br> 代わりに移動操作の逆転（左移動で右に進む等）を設定できるようになる |
 
 ## インベントリ操作
-| Mod名             | DL                | 前提Mod              |
-| ----------------- |:-----------------:| -------------------- |
-| Crafting Tweaks   | [CurseForge][401] |                      |
-| Dual Hotbar       | [CurseForge][402] |                      |
-| Mouse Tweaks      | [CurseForge][403] |                      |
-| Quick Hotbar      | [CurseForge][404] |                      |
-| TrashSlot         | [CurseForge][405] |                      |
+| Mod名           | DL        | 前提Mod | 解説   | Comment                                                                                                                              |
+| --------------- | :-------: | ------- | :----: | -------                                                                                                                              |
+| Crafting Tweaks | [CF][401] |         |        | 作業台の画面で様々な操作を1クリックorキーで行えるようになる <br> 独自の作業台を持つModへの対応も多い                                 |
+| Dual Hotbar     | [CF][402] |         |        | ホットバーを2列分表示し、インベントリ画面を経由せずに使用できるようにする <br> ホットバーをカスタマイズする他Modと競合する可能性有り |
+| Mouse Tweaks    | [CF][403] |         |        | マウスの左/右クリックとホイールスクロールに便利な操作を追加する <br> インベントリの整理・作業台へのアイテム設置等が楽になる          |
+| Quick Hotbar    | [CF][404] |         |        | ホットバーとインベントリのアイテムを行/列単位で入れ替えることができるようになる <br> 細かくコンフィグで設定可                        |
+| TrashSlot       | [CF][405] |         |        | インベントリ画面にゴミ箱スロットを追加する <br> 位置はマウスドラッグで変更可能で、競合するModも少ない                                |
 
 ## 一括破壊系
-| Mod名           | DL                | 前提Mod              |
-| --------------- |:-----------------:| -------------------- |
-| VeinMiner       | [CurseForge][501] |                      |
-| McAssistant     | [JUF       ][502] |                      |
+| Mod名       | DL         | 前提Mod | 解説   | Comment |
+| ----------- | :--------: | ------- | :----: | ------- |
+| VeinMiner   | [CF][501]  |         |        |         |
+| McAssistant | [JUF][502] |         |        |         |
 
 ## コマンド拡張
-| Mod名           | DL                | 前提Mod              |
-| --------------- |:-----------------:| -------------------- |
-| KeyToCommand    | [JUF       ][600] |                      |
-| HelpFixer       | [CurseForge][601] |                      |
+| Mod名        | DL         | 前提Mod | 解説   | Comment |
+| ------------ | :--------: | ------- | :----: | ------- |
+| KeyToCommand | [JUF][600] |         |        |         |
+| HelpFixer    | [CF][601]  |         |        |         |
 
 ## 鉱石辞書
-| Mod名           | DL                | 前提Mod              |
-| --------------- |:-----------------:| -------------------- |
-| Auto Unify      | [JUF][701]        |                      |
+| Mod名      | DL         | 前提Mod | 解説   | Comment |
+| ---------- | :--------: | ------- | :----: | ------- |
+| Auto Unify | [JUF][701] |         |        |         |
 
 ## NEI拡張
-| Mod名                   | DL                | 前提Mod                |
-| ------------------------|:-----------------:| ---------------------- |
-| INpureCore              | [CurseForge][801] | [NotEnoughItems][2003] |
-| Just Enough Calculation | [CurseForge][802] | [NotEnoughItems][2003] |
-| IC2 Nei Crop Plugin     | [CurseForge][803] | [NotEnoughItems][2003] |
-| NEI Addons              | [CurseForge][804] | [NotEnoughItems][2003] |
-| NEI Integration         | [CurseForge][805] | [NotEnoughItems][2003] |
-| NotEnoughResources      | [CurseForge][806] | [NotEnoughItems][2003] |
-| Thaumcraft NEI Plugin   | [CurseForge][807] | [NotEnoughItems][2003] |
+| Mod名                   | DL        | 前提Mod                | 解説   | Comment |
+| ----------------------- | :-------: | ---------------------- | :----: | ------- |
+| INpureCore              | [CF][801] | [NotEnoughItems][2003] |        |         |
+| Just Enough Calculation | [CF][802] | [NotEnoughItems][2003] |        |         |
+| IC2 Nei Crop Plugin     | [CF][803] | [NotEnoughItems][2003] |        |         |
+| NEI Addons              | [CF][804] | [NotEnoughItems][2003] |        |         |
+| NEI Integration         | [CF][805] | [NotEnoughItems][2003] |        |         |
+| NotEnoughResources      | [CF][806] | [NotEnoughItems][2003] |        |         |
+| Thaumcraft NEI Plugin   | [CF][807] | [NotEnoughItems][2003] |        |         |
 
 ## Waila拡張
-| Mod名                   | DL                | 前提Mod                           | Comment  |
-| ----------------------- |:-----------------:| --------------------------------- | -------- |
-| Waila Harvestability    | [CurseForge][901] | [Waila][2004]                     |          |
-| WAILA Plugins           | [CurseForge][902] | [Waila][2004] & [EnderCore][2002] |          |
-| Wawla                   | [CurseForge][903] | [Waila][2004]                     |          |
-| OmniOcular              | [Jenkins][904]    | [Waila][2004]                     |          |
+| Mod名                | DL             | 前提Mod                           | 解説   | Comment |
+| -------------------- | :------------: | --------------------------------- | :----: | ------- |
+| Waila Harvestability | [CF][901]      | [Waila][2004]                     |        |         |
+| WAILA Plugins        | [CF][902]      | [Waila][2004] & [EnderCore][2002] |        |         |
+| Wawla                | [CF][903]      | [Waila][2004]                     |        |         |
+| OmniOcular           | [Jenkins][904] | [Waila][2004]                     |        |         |
 
 ## その他
-| Mod名               | DL                         | 前提Mod              |
-| ------------------- |:------------------:| -------------------- |
-| Biome Tweaker       | [CurseForge][1001] |                      |
-| Extended Potions    | [CurseForge][1002] |                      |
-| Toggler             | [CurseForge][1003] |                      |
-| PickupWidely        | [JUF][1004]        |                      |
-| SpawnChecker        | [JUF][1005]        |                      |
+| Mod名            | DL          | 前提Mod | 解説   | Comment |
+| ---------------- | :---------: | ------- | :----: | ------- |
+| Biome Tweaker    | [CF][1001]  |         |        |         |
+| Extended Potions | [CF][1002]  |         |        |         |
+| Toggler          | [CF][1003]  |         |        |         |
+| PickupWidely     | [JUF][1004] |         |        |         |
+| SpawnChecker     | [JUF][1005] |         |        |         |
 
 <!-- Link IDs -->
 
